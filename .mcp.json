@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "attherate": {
+      "type": "http",
+      "url": "https://service.attherate.ai/mcp"
+    }
+  }
+}

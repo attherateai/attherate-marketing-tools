@@ -1,0 +1,12 @@
+{
+  "name": "attherate-marketing-tools",
+  "displayName": "AtTheRate Marketing Tools",
+  "privacyPolicyUrl": "https://attherate.ai/privacy-policy",
+  "version": "1.0.0",
+  "description": "Analyze ad performance in AtTheRate, preview campaign changes, and search public YouTube and X content with workspace approval.",
+  "author": { "name": "AtTheRate", "url": "https://attherate.ai" },
+  "homepage": "https://attherate.ai",
+  "repository": "https://github.com/attherateai/attherate-marketing-tools",
+  "license": "UNLICENSED",
+  "keywords": ["marketing", "advertising", "campaigns", "analytics"]
+}
